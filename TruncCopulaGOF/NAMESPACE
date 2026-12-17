@@ -1,0 +1,5 @@
+useDynLib(TruncCopulaGOF, .registration = TRUE, .fixes = "C_")
+export(trunc_copula_gof)
+export(trunc_copula_local_power)
+S3method(print,trunc_midpoint_htest)
+S3method(print,trunc_copula_gof_list)

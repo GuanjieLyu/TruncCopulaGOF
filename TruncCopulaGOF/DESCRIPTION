@@ -1,0 +1,22 @@
+Package: TruncCopulaGOF
+Type: Package
+Title: Goodness-of-Fit Tests for Copulas under Dependent Left Truncation
+Version: 0.7.0
+Date: 2026-12-16
+Authors@R: person("Guanjie", "Lyu", email = "lvg@uwindsor.ca",
+                  role = c("aut", "cre", "cph"))
+Description: Implements a Cramér–von Mises goodness-of-fit test for copula
+    models of dependent left truncation, where a subject is observed only
+    if entry precedes the event. The test compares the empirical
+    distribution of the observed pairs with the distribution predicted by
+    the fitted model under the same truncation rule. Model fitting builds
+    on the likelihood approach of Emura and Wang (2012)
+    <doi:10.1016/j.jmva.2012.03.012>.
+Author: Guanjie Lyu [aut, cre, cph]
+Maintainer: Guanjie Lyu <lvg@uwindsor.ca>
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+Imports: stats, utils
+LazyData: true
+NeedsCompilation: yes
